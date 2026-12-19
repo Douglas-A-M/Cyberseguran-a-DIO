@@ -1,2 +1,3 @@
-# Cyberseguran-a-DIO
+# Cybersegurança-e-DIO
 Curso de cybersegurança Santander com a DIO
+Tive a oportunidade de aplicar na prática com o auxilio das aulas métodos de invasão e obtenção de dados utilizando a Medusa e o Kali Linux, pude perceber com esse conteúdo que apesar de a Medusa ser algo menos complexo (dito até pela Isadora) e existirem outros mais "funcionais" para esse tipo de objetivo, ainda sim foi bastante divertido e esclarecedor poder mexer com Metasploitable2 e o Kali para obter acesso a maquinas vulneráveis e me ajudar a perceber como o básico como uma simples senha ou um nome de usuário num login de site pode ser o suficiente para estarem extraindo dados nossos, ou seja, que devemos estar sempre atentos a melhorias de segurança mesmo que nas coisas mais simples.
